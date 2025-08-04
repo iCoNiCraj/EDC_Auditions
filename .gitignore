@@ -1,0 +1,10 @@
+*.pyc  
+*~
+venv/
+db.sqlite3
+__pycache__/
+media
+registration/static/dist/styles.css
+migrations/
+staticfiles/
+access_logs.txt
